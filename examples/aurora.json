@@ -1,0 +1,70 @@
+{
+  "id": "demo",
+  "title": "极光为什么会变色？",
+  "count": 6,
+  "tone": "平实科普",
+  "ratio": "16:9",
+  "quality": 720,
+  "voice": 49,
+  "speed": 1.0,
+  "subs": true,
+  "titles": true,
+  "accent": "mint",
+  "music": "",
+  "volume": 12,
+  "notes": "依据下列两篇科普资料整理。画面为程序绘制的示意插图。",
+  "refs": [
+    {
+      "title": "NASA Science / Auroras",
+      "url": "https://science.nasa.gov/sun/auroras/",
+      "excerpt": "太阳活动、磁场和带电粒子的关系，氧与氮在不同条件下发出的光。"
+    },
+    {
+      "title": "NASA / A Guide to Finding and Photographing Auroras",
+      "url": "https://science.nasa.gov/feature/nasas-guide-to-finding-and-photographing-auroras/",
+      "excerpt": "红色与绿色的来源、氮产生的色彩，以及多种颜色如何混合。"
+    }
+  ],
+  "rev": 1,
+  "search": false,
+  "notice": "示例项目，旁白已人工校订。",
+  "updated": 1798314400.217854,
+  "shots": [
+    {
+      "heading": "极光为什么会变色？",
+      "text": "同一片夜空里，极光的下摆泛着绿，顶上却透着红。是什么给这道光幕上了色？",
+      "style": "aurora",
+      "asset": ""
+    },
+    {
+      "heading": "从太阳出发",
+      "text": "太阳不断向外吹出一股带电粒子流，叫作太阳风。它能把能量传给地球周围的磁场环境。",
+      "style": "solar",
+      "asset": ""
+    },
+    {
+      "heading": "沿磁力线抵达",
+      "text": "在地球附近，一些电子被加速，沿着磁力线冲向两极附近的高层大气。",
+      "style": "planet",
+      "asset": ""
+    },
+    {
+      "heading": "碰撞之后",
+      "text": "电子撞上大气中的原子和分子，把一部分能量交给它们。当它们释放这些能量，就可能发出可见光。",
+      "style": "stars",
+      "asset": ""
+    },
+    {
+      "heading": "氧的两种颜色",
+      "text": "最常见的绿光，来自离地面一百公里左右的氧原子。在更高、更稀薄的大气中，氧原子还能发出红光。",
+      "style": "rays",
+      "asset": ""
+    },
+    {
+      "heading": "一片天空，几层光",
+      "text": "氮也会贡献蓝色和粉色。我们抬头看到的那道彩色光幕，其实是不同高度、不同气体发出的光，叠在了一起。",
+      "style": "aurora",
+      "asset": ""
+    }
+  ]
+}

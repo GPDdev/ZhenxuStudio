@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>帧序 | 全自动视频生产工作台</title><link rel="stylesheet" href="/ui/app.css"><link rel="icon" href="/ui/logo.svg"></head>
+<body>
+<header><div class="brand"><img src="/ui/logo.svg" width="31" alt="">帧序 <small>STUDIO</small></div>
+<div class="heading"><button id="library" class="ghost" title="项目列表" data-i="folder"></button><input id="title" maxlength="50" aria-label="片名"><span id="save"></span></div>
+<button id="open" class="ghost" data-i="folder">文件夹</button><button id="export" class="primary" data-i="export">导出视频</button></header>
+<div class="layout">
+<aside><button class="primary" id="new" data-i="plus">新建视频</button><div class="row section">我的项目 <span id="total"></span></div><div id="projects"></div>
+<div class="bottom"><button class="ghost" data-i="help" id="help">使用指南</button><button class="ghost" data-i="power" id="quit">退出工作台</button>
+<div class="local"><b></b>本机运行 <span>LOCAL</span></div></div>
+</aside>
+<main>
+<div class="workspace">
+<section class="monitor"><div class="row bar"><strong id="viewTitle">成片预览</strong><div id="info"></div></div>
+<div class="stage" id="stage"><div id="media"></div><div id="busy" hidden></div></div>
+<div class="transport"><span id="tc">00:00</span><input type="range" min="0" max="1000" value="0" id="scrub" aria-label="播放进度"><span id="end">00:00</span></div>
+<div class="controls"><button id="sound" class="ghost" title="静音" data-i="volume"></button><div><button id="prev" class="ghost" title="上一镜" data-i="prev"></button><button id="play" title="播放" data-i="play"></button><button id="next" class="ghost" title="下一镜" data-i="next"></button></div><button id="full" class="ghost" title="全屏预览" data-i="full"></button></div>
+</section>
+<section class="inspector"><nav><button data-tab="shot" class="active">分镜</button><button data-tab="source">资料</button><button data-tab="config">设置</button><button data-tab="file">成品</button></nav>
+<div id="panel"></div></section>
+</div>
+<section class="timeline"><div class="row bar"><strong data-i="film">分镜时间线</strong><span id="count"></span><div class="tools"><button class="ghost" id="left" title="前移" data-i="left"></button><button class="ghost" id="right" title="后移" data-i="right"></button><button class="ghost" id="copy" title="复制分镜" data-i="copy"></button><button class="ghost" id="del" title="删除分镜" data-i="trash"></button><button id="batch" data-i="photo" title="按编号、文件名或顺序批量匹配镜头">批量配图</button><button id="add" data-i="plus">添加分镜</button></div></div>
+<div id="strip"></div></section>
+</main></div>
+<dialog id="dialog"></dialog><div role="status" id="toast" hidden></div><input id="upload" type="file" hidden><audio id="audio"></audio>
+<script src="/ui/app.js"></script></body></html>

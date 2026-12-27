@@ -1,0 +1,15 @@
+/runtime/
+/projects/
+/.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.part
+运行日志.txt
+.readme-checkpoint-*.md
+HANDOFF.md
+.env*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
